@@ -1,6 +1,6 @@
 # Utilities Meter-to-Cash — public demo
 
-A static, no-login build of the **Utilities Meter-to-Cash Intelligence** app (Oil, Gas & Energy use case 16 in
+A static, no-login build of the **Utilities Meter-to-Cash Intelligence** app (Oil, Gas & Energy use case 35 in
 [`mfg-use-cases`](https://github.com/sfc-gh-dfreriks/mfg-use-cases)), built for GitHub Pages under
 `/mfg-utilities-m2c-public/`.
 
@@ -79,8 +79,8 @@ VITE_STATIC=1 BASE_PATH=/mfg-utilities-m2c-public/ npx vite build
 For live queries, source switching and free-text Ask Cortex, deploy from the source repo:
 ```bash
 git clone https://github.com/sfc-gh-dfreriks/mfg-use-cases
-cd mfg-use-cases/use_cases/16_utilities_meter_to_cash
+cd mfg-use-cases/use_cases/35_utilities_meter_to_cash
 bash tools/build_local.sh
 cd app && npm install && npm run dev   # http://localhost:5203 (API on 3026)
 ```
-See [use_cases/16_utilities_meter_to_cash/README.md](https://github.com/sfc-gh-dfreriks/mfg-use-cases/blob/main/use_cases/16_utilities_meter_to_cash/README.md) for full setup instructions.
+See [use_cases/35_utilities_meter_to_cash/README.md](https://github.com/sfc-gh-dfreriks/mfg-use-cases/blob/main/use_cases/35_utilities_meter_to_cash/README.md) for full setup instructions.
